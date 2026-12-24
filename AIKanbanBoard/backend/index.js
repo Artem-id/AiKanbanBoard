@@ -15,7 +15,7 @@ const app = express();
 
 app.use(
   cors({
-    origin: process.env.CLIENT_URL || "http://136.234.175.21", // Ваш IP
+    origin: process.env.CLIENT_URL || "http://46.149.68.214", // Ваш IP
     credentials: true,
   }),
 );

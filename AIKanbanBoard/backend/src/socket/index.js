@@ -16,7 +16,7 @@ const userCanAccessBoard = async (userId, boardId) => {
 const initSocket = (httpServer) => {
     const io = new Server(httpServer, {
     cors: {
-      origin: process.env.CLIENT_URL || "http://136.234.175.21", // Укажите ваш IP или домен
+      origin: process.env.CLIENT_URL || "http://46.149.68.214", // Указать IP или домен
       methods: ["GET", "POST"],
       credentials: true,
     },
